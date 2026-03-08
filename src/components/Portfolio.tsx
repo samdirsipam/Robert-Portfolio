@@ -7,6 +7,7 @@ import { Play } from "lucide-react";
 import thumb1 from "../assets/thumb1.png";
 import thumb2 from "../assets/thumb2.png";
 import thumb3 from "../assets/thumb3.png";
+import thumb4 from "../assets/thumb4.jpg";
 
 const Portfolio = () => {
   const categories = ["All", "Ads", "Short Films", "YouTube Edits"];
@@ -38,6 +39,14 @@ const Portfolio = () => {
       duration: "7:09",
       videoUrl:
         "https://drive.google.com/file/d/1AxM7P-8ocWKNdd3vm4nbOwcBkuZLjOBK/preview",
+    },
+    {
+      id: 4,
+      title: "Good Friday Song",
+      category: "YouTube Edits",
+      thumbnail: thumb4,
+      duration: "7:09",
+      videoUrl: "https://www.youtube.com/embed/QhH41RIPekk",
     },
   ];
 
